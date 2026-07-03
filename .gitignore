@@ -1,0 +1,20 @@
+# Rust / Soroban
+/contracts/target
+**/target
+.soroban
+.stellar
+
+# Node
+node_modules
+dist
+
+# Env (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+.idea
+.vscode
+*.log
